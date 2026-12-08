@@ -1,13 +1,13 @@
 let num = Math.floor(Math.random() * 14)+1;
 
 if (num % 3 == 0) {
-  console.log(num + "は３の倍数です");
+  console.log("３の倍数です");
 }
 else if  (num %5 ==0) {
-  console.log(num + "は５の倍数です");
+  console.log("５の倍数です");
 }
 else if (num %3 ==0 && num %5 ==0) {
-  console.log(num + "は３と５の倍数です");
+  console.log("３と５の倍数です");
 }
 else {
   console.log(num);
